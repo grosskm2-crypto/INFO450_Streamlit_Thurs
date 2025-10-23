@@ -9,7 +9,7 @@ Original file is located at
 
 try:
   import streamlit as st
-except ModuleNotFoundError
+except ModuleNotFoundError:
   import os
   os.system("pip install streamlit")
   import streamlit as st
